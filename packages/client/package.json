@@ -1,0 +1,28 @@
+{
+  "name": "@metaverse/client",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@metaverse/shared": "workspace:*",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "phaser": "^3.60.0",
+    "socket.io-client": "^4.6.1",
+    "axios": "^1.4.0",
+    "simple-peer": "^9.11.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.14",
+    "@types/react-dom": "^18.2.6",
+    "@types/simple-peer": "^9.11.5",
+    "@vitejs/plugin-react": "^4.0.1",
+    "typescript": "^5.1.6",
+    "vite": "^4.3.9"
+  }
+}
